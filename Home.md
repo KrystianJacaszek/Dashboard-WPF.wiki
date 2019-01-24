@@ -1,1 +1,1 @@
-# Dashboard App
+# Utworzenie aplikacji Dashboard
