@@ -1,1 +1,1 @@
-# Utworzenie aplikacji Dashboard
+Witaj w dokumentacji Dashboard-WPF.
