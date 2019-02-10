@@ -1,6 +1,6 @@
-## Główne cechy architektury
+## Główne cechy architektury  
 Wzorzec: MVVM
-Typ aplikacji: UWP (Win Creators Update+)
+Typ aplikacji: UWP (Win Creators Update+)  
 Struktura UI: Aplikacja składa się jedynie z głownego ekranu będącego "dashboardem" z widżetami. Każdy widżet oparty jest na UserControl **Widget** znajdującej się w CustomControls - która odpowiada za stworzenie wizualnego boxu na widżet.
 
 ## Struktura Plików
